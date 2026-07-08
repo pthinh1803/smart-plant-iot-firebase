@@ -1,0 +1,31 @@
+# Local/private files
+.env
+.env.*
+firebase_key.json
+serviceAccount*.json
+*.key
+*.pem
+account*.txt
+
+# Build/cache outputs
+dist/
+.firebase/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Original private reports/source packages are not part of this public showcase
+*.docx
+*.pdf
+*.rar
+*.zip
+private-source/
+src-private/

@@ -1,0 +1,27 @@
+{
+  "sensor": {
+    "temp": 28.4,
+    "hum": 65,
+    "ldr": 820,
+    "ph": 6.8,
+    "seq": 1,
+    "sampleId": "sample-1",
+    "espSentAtMs": 1710000000000,
+    "firebaseReceivedAtMs": 1710000000120
+  },
+  "control": {
+    "fan": false,
+    "motor": false,
+    "light": true
+  },
+  "status": {
+    "fan": false,
+    "motor": false,
+    "light": true
+  },
+  "latest_prediction": {
+    "label": "medium",
+    "confidence": 0.91,
+    "time": "2026-07-08T10:00:00Z"
+  }
+}
